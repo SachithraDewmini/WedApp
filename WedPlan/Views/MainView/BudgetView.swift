@@ -6,7 +6,7 @@ import LocalAuthentication
 
 struct BudgetView: View {
     @EnvironmentObject var weddingVM: WeddingViewModel
-    @StateObject private var budgetVM = BudgetViewModel()
+    @EnvironmentObject var budgetVM: BudgetViewModel
 
     @State private var showAddExpense    = false
     @State private var isUnlocked       = false
@@ -67,12 +67,12 @@ struct BudgetView: View {
                 await loadExpensesIfNeeded()
             }
             // Re-load when the wedding changes (e.g. after login completes)
-            .onChange(of: weddingVM.wedding?.id) { newId in
+            .onChange(of: weddingVM.wedding?.id) { _, newId in
                 guard let id = newId else { return }
                 Task { await budgetVM.loadExpenses(weddingId: id) }
             }
             // Sync spent budget back to WeddingViewModel whenever expenses change
-            .onChange(of: budgetVM.expenses.count) { _ in
+            .onChange(of: budgetVM.expenses.count) { _, _ in
                 Task {
                     await weddingVM.updateSpentBudget(budgetVM.getTotalSpent())
                 }

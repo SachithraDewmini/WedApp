@@ -2,16 +2,42 @@
 //  WedPlanApp.swift
 //  WedPlan
 //
-//  Created by COBSCCOMP242P-057 on 2026-04-04.
-//
 
 import SwiftUI
+import FirebaseCore
+import UserNotifications
 
 @main
 struct WedPlanApp: App {
+    @StateObject private var authVM = AuthViewModel()
+    
+    init() {
+        FirebaseApp.configure()
+        NotificationManager.shared.requestPermission()
+    }
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainAppView()
+                .environmentObject(authVM)
+        }
+    }
+    
+    }
+
+
+struct MainAppView: View {
+    @EnvironmentObject var authVM: AuthViewModel
+    
+    var body: some View {
+        Group {
+            if authVM.isLoggedIn {
+                HomeView()
+                    .environmentObject(authVM)
+            } else {
+                SplashView()
+                    .environmentObject(authVM)
+            }
         }
     }
 }

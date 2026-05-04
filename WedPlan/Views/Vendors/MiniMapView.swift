@@ -12,16 +12,15 @@ struct MiniMapView: View {
     let title: String
     
     var body: some View {
-        Map(initialPosition: .region(MKCoordinateRegion(
-            center: CLLocationCoordinate2D(latitude: latitude, longitude: longitude),
-            span: MKCoordinateSpan(latitudeDelta: 0.01, longitudeDelta: 0.01)
-        ))) {
+        Map {
             Marker(title, coordinate: CLLocationCoordinate2D(latitude: latitude, longitude: longitude))
         }
+        .mapStyle(.standard)
         .disabled(true)
         .overlay(
             RoundedRectangle(cornerRadius: 12)
                 .stroke(AppColors.inputBorder, lineWidth: 1)
         )
+        .frame(height: 180)
     }
 }

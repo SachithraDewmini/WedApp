@@ -3,26 +3,130 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 70;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		07ECC75D9CEB035994A841B7 /* BudgetViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76893CF89D15792FE433C1B6 /* BudgetViewModelTests.swift */; };
+		143EF1286771FFC852C13BE1 /* VendorViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05DB00DCD3E9CB4ACC64F0A2 /* VendorViewModelTests.swift */; };
+		2F28AFD9EBC0C440D9A2F72B /* WedPlanWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 77AEF9562F9DD4FD0088FAF7 /* WedPlanWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		542410D19AB163103420CF3B /* GuestViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55AD5B797C693D5E07B615CC /* GuestViewModelTests.swift */; };
+		580FB79252243CB8D8F17271 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A59AC600296FF41398EAD654 /* SwiftUI.framework */; };
+		69DE0790D10E6AF20598B37D /* WeddingNotificationServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC2213685939EEF16ECF7EBF /* WeddingNotificationServiceTests.swift */; };
+		7590D106C7C419459FDC4FFE /* BudgetLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE699FE7DECED18866C6250D /* BudgetLogicTests.swift */; };
+		770FF1292F84AD0B0002D97E /* BuildFile in Frameworks */ = {isa = PBXBuildFile; };
+		778ECC402F80BF88004C60C4 /* BuildFile in Frameworks */ = {isa = PBXBuildFile; };
+		778ECC422F80BF88004C60C4 /* BuildFile in Frameworks */ = {isa = PBXBuildFile; };
+		778ECC442F80BF88004C60C4 /* BuildFile in Frameworks */ = {isa = PBXBuildFile; };
+		77AEFEB62F9DE6E80088FAF7 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 77AEFEB52F9DE6E80088FAF7 /* FirebaseCore */; };
+		77AEFEB82F9DE6F30088FAF7 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 77AEFEB72F9DE6F30088FAF7 /* FirebaseAuth */; };
+		77AEFEBA2F9DE6FB0088FAF7 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 77AEFEB92F9DE6FB0088FAF7 /* FirebaseFirestore */; };
+		77AEFEBC2F9DE7070088FAF7 /* FirebaseFirestoreCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = 77AEFEBB2F9DE7070088FAF7 /* FirebaseFirestoreCombine-Community */; };
+		77AEFEC02F9DE7C30088FAF7 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 77AEFEBF2F9DE7C30088FAF7 /* FirebaseStorage */; };
+		8FA43DD5E0F30E3686D33AE8 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 34FD4E1F64F67C4A17DD853D /* WidgetKit.framework */; };
+		A069E00C2E63AD445FDDAC4F /* AuthViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26134E2B7A95F7830F4BAA21 /* AuthViewModelTests.swift */; };
+		E142D2E3028D23C796FA25CB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7D6E95BD92E7E3F33640668B /* Foundation.framework */; };
+		F29A624FB82CFE8178027208 /* WeddingModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FFDD2C79618E4B8D9618886 /* WeddingModelTests.swift */; };
+		F5248EA2E05D96BBE3DEFF65 /* WedPlanWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66E16A54A3A5A45B22AE3D8B /* WedPlanWidget.swift */; };
+		F72A8A0076CCCE6FB40C912A /* CalendarViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B8BB75960F7943B8BA2726 /* CalendarViewModelTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C376AD360B6B5E633E5D20F6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 778ECBE42F80B9B5004C60C4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 778ECBEB2F80B9B5004C60C4;
+			remoteInfo = WedPlan;
+		};
+		F329510E7DF9D364F00049C5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 778ECBE42F80B9B5004C60C4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 77AEF9552F9DD4FD0088FAF7;
+			remoteInfo = WedPlanWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9396BC9B0441E0294AC8A89C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				2F28AFD9EBC0C440D9A2F72B /* WedPlanWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		05DB00DCD3E9CB4ACC64F0A2 /* VendorViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VendorViewModelTests.swift; sourceTree = "<group>"; };
+		1072C75C1AAEEE7BC295EC4E /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = DEVELOPER_DIR; };
+		26134E2B7A95F7830F4BAA21 /* AuthViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AuthViewModelTests.swift; sourceTree = "<group>"; };
+		34FD4E1F64F67C4A17DD853D /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = DEVELOPER_DIR; };
+		46C8FDCB35B8665AF8465C1D /* WedPlanTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WedPlanTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4C37300F298C60F75F3A257C /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = DEVELOPER_DIR; };
+		55AD5B797C693D5E07B615CC /* GuestViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GuestViewModelTests.swift; sourceTree = "<group>"; };
+		5FFDD2C79618E4B8D9618886 /* WeddingModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WeddingModelTests.swift; sourceTree = "<group>"; };
+		66E16A54A3A5A45B22AE3D8B /* WedPlanWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WedPlanWidget.swift; sourceTree = "<group>"; };
+		76893CF89D15792FE433C1B6 /* BudgetViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BudgetViewModelTests.swift; sourceTree = "<group>"; };
 		778ECBEC2F80B9B5004C60C4 /* WedPlan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WedPlan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		77AEF9562F9DD4FD0088FAF7 /* WedPlanWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WedPlanWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D6E95BD92E7E3F33640668B /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		83B8BB75960F7943B8BA2726 /* CalendarViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CalendarViewModelTests.swift; sourceTree = "<group>"; };
+		A59AC600296FF41398EAD654 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = DEVELOPER_DIR; };
+		FC2213685939EEF16ECF7EBF /* WeddingNotificationServiceTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WeddingNotificationServiceTests.swift; sourceTree = "<group>"; };
+		FE699FE7DECED18866C6250D /* BudgetLogicTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BudgetLogicTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		778ECBEE2F80B9B5004C60C4 /* WedPlan */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
 			path = WedPlan;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		4D51A363FCC23A6C32D7C8F8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E142D2E3028D23C796FA25CB /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		778ECBE92F80B9B5004C60C4 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				778ECC442F80BF88004C60C4 /* BuildFile in Frameworks */,
+				77AEFEBC2F9DE7070088FAF7 /* FirebaseFirestoreCombine-Community in Frameworks */,
+				77AEFEC02F9DE7C30088FAF7 /* FirebaseStorage in Frameworks */,
+				77AEFEB82F9DE6F30088FAF7 /* FirebaseAuth in Frameworks */,
+				77AEFEB62F9DE6E80088FAF7 /* FirebaseCore in Frameworks */,
+				770FF1292F84AD0B0002D97E /* BuildFile in Frameworks */,
+				778ECC402F80BF88004C60C4 /* BuildFile in Frameworks */,
+				778ECC422F80BF88004C60C4 /* BuildFile in Frameworks */,
+				77AEFEBA2F9DE6FB0088FAF7 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		77AEF9532F9DD4FD0088FAF7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FA43DD5E0F30E3686D33AE8 /* WidgetKit.framework in Frameworks */,
+				580FB79252243CB8D8F17271 /* SwiftUI.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -34,6 +138,9 @@
 			children = (
 				778ECBEE2F80B9B5004C60C4 /* WedPlan */,
 				778ECBED2F80B9B5004C60C4 /* Products */,
+				84846417D6BFCA60DFE99E71 /* WedPlanWidget */,
+				B6238CD39424987AF9C85F24 /* Frameworks */,
+				BC8D28247AB39F8A4C0CEFF4 /* WedPlanTests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -41,13 +148,77 @@
 			isa = PBXGroup;
 			children = (
 				778ECBEC2F80B9B5004C60C4 /* WedPlan.app */,
+				77AEF9562F9DD4FD0088FAF7 /* WedPlanWidgetExtension.appex */,
+				46C8FDCB35B8665AF8465C1D /* WedPlanTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		84846417D6BFCA60DFE99E71 /* WedPlanWidget */ = {
+			isa = PBXGroup;
+			children = (
+				66E16A54A3A5A45B22AE3D8B /* WedPlanWidget.swift */,
+			);
+			path = WedPlanWidget;
+			sourceTree = "<group>";
+		};
+		B6238CD39424987AF9C85F24 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4C37300F298C60F75F3A257C /* WidgetKit.framework */,
+				1072C75C1AAEEE7BC295EC4E /* SwiftUI.framework */,
+				34FD4E1F64F67C4A17DD853D /* WidgetKit.framework */,
+				A59AC600296FF41398EAD654 /* SwiftUI.framework */,
+				CED8C5579D482F803DB5AB33 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		BC8D28247AB39F8A4C0CEFF4 /* WedPlanTests */ = {
+			isa = PBXGroup;
+			children = (
+				5FFDD2C79618E4B8D9618886 /* WeddingModelTests.swift */,
+				26134E2B7A95F7830F4BAA21 /* AuthViewModelTests.swift */,
+				FE699FE7DECED18866C6250D /* BudgetLogicTests.swift */,
+				05DB00DCD3E9CB4ACC64F0A2 /* VendorViewModelTests.swift */,
+				76893CF89D15792FE433C1B6 /* BudgetViewModelTests.swift */,
+				55AD5B797C693D5E07B615CC /* GuestViewModelTests.swift */,
+				83B8BB75960F7943B8BA2726 /* CalendarViewModelTests.swift */,
+				FC2213685939EEF16ECF7EBF /* WeddingNotificationServiceTests.swift */,
+			);
+			name = WedPlanTests;
+			path = WedPlanTests;
+			sourceTree = "<group>";
+		};
+		CED8C5579D482F803DB5AB33 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				7D6E95BD92E7E3F33640668B /* Foundation.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		38D88D25FA62CE77F8700F7C /* WedPlanTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 634817DDC9F1F8E03CBC78D5 /* Build configuration list for PBXNativeTarget "WedPlanTests" */;
+			buildPhases = (
+				135F087DA018250672BF108E /* Sources */,
+				4D51A363FCC23A6C32D7C8F8 /* Frameworks */,
+				BDAF5931134DB4F7FB586D84 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				77EF4D8A82E8459097105BBD /* PBXTargetDependency */,
+			);
+			name = WedPlanTests;
+			productName = WedPlanTests;
+			productReference = 46C8FDCB35B8665AF8465C1D /* WedPlanTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		778ECBEB2F80B9B5004C60C4 /* WedPlan */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 778ECBF72F80B9B7004C60C4 /* Build configuration list for PBXNativeTarget "WedPlan" */;
@@ -55,20 +226,37 @@
 				778ECBE82F80B9B5004C60C4 /* Sources */,
 				778ECBE92F80B9B5004C60C4 /* Frameworks */,
 				778ECBEA2F80B9B5004C60C4 /* Resources */,
+				9396BC9B0441E0294AC8A89C /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				AFCE2616B42B0ECCFCFB66F9 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				778ECBEE2F80B9B5004C60C4 /* WedPlan */,
 			);
 			name = WedPlan;
-			packageProductDependencies = (
-			);
 			productName = WedPlan;
 			productReference = 778ECBEC2F80B9B5004C60C4 /* WedPlan.app */;
 			productType = "com.apple.product-type.application";
+		};
+		77AEF9552F9DD4FD0088FAF7 /* WedPlanWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 77AEF9602F9DD4FF0088FAF7 /* Build configuration list for PBXNativeTarget "WedPlanWidgetExtension" */;
+			buildPhases = (
+				77AEF9522F9DD4FD0088FAF7 /* Sources */,
+				77AEF9532F9DD4FD0088FAF7 /* Frameworks */,
+				77AEF9542F9DD4FD0088FAF7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WedPlanWidgetExtension;
+			productName = WedPlanWidgetExtension;
+			productReference = 77AEF9562F9DD4FD0088FAF7 /* WedPlanWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -77,15 +265,22 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2620;
-				LastUpgradeCheck = 2620;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
 				TargetAttributes = {
+					38D88D25FA62CE77F8700F7C = {
+						TestTargetID = 778ECBEB2F80B9B5004C60C4;
+					};
 					778ECBEB2F80B9B5004C60C4 = {
-						CreatedOnToolsVersion = 26.2;
+						CreatedOnToolsVersion = 16.0;
+					};
+					77AEF9552F9DD4FD0088FAF7 = {
+						CreatedOnToolsVersion = 16.0;
 					};
 				};
 			};
 			buildConfigurationList = 778ECBE72F80B9B5004C60C4 /* Build configuration list for PBXProject "WedPlan" */;
+			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -93,13 +288,16 @@
 				Base,
 			);
 			mainGroup = 778ECBE32F80B9B5004C60C4;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
+			packageReferences = (
+				77AEFEB42F9DE6CB0088FAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			productRefGroup = 778ECBED2F80B9B5004C60C4 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				778ECBEB2F80B9B5004C60C4 /* WedPlan */,
+				77AEF9552F9DD4FD0088FAF7 /* WedPlanWidgetExtension */,
+				38D88D25FA62CE77F8700F7C /* WedPlanTests */,
 			);
 		};
 /* End PBXProject section */
@@ -112,9 +310,38 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		77AEF9542F9DD4FD0088FAF7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BDAF5931134DB4F7FB586D84 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		135F087DA018250672BF108E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F29A624FB82CFE8178027208 /* WeddingModelTests.swift in Sources */,
+				A069E00C2E63AD445FDDAC4F /* AuthViewModelTests.swift in Sources */,
+				7590D106C7C419459FDC4FFE /* BudgetLogicTests.swift in Sources */,
+				143EF1286771FFC852C13BE1 /* VendorViewModelTests.swift in Sources */,
+				07ECC75D9CEB035994A841B7 /* BudgetViewModelTests.swift in Sources */,
+				542410D19AB163103420CF3B /* GuestViewModelTests.swift in Sources */,
+				F72A8A0076CCCE6FB40C912A /* CalendarViewModelTests.swift in Sources */,
+				69DE0790D10E6AF20598B37D /* WeddingNotificationServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		778ECBE82F80B9B5004C60C4 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -122,9 +349,41 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		77AEF9522F9DD4FD0088FAF7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F5248EA2E05D96BBE3DEFF65 /* WedPlanWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		77EF4D8A82E8459097105BBD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = WedPlan;
+			target = 778ECBEB2F80B9B5004C60C4 /* WedPlan */;
+			targetProxy = C376AD360B6B5E633E5D20F6 /* PBXContainerItemProxy */;
+		};
+		AFCE2616B42B0ECCFCFB66F9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = WedPlanWidgetExtension;
+			target = 77AEF9552F9DD4FD0088FAF7 /* WedPlanWidgetExtension */;
+			targetProxy = F329510E7DF9D364F00049C5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		3B3DEE6CF69D36938DE11F70 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
 		778ECBF52F80B9B7004C60C4 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -177,7 +436,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -234,12 +493,13 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -249,10 +509,18 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WedPlan/WedPlan.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "WedPlan needs access to your calendar to sync wedding events.";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "WedPlan needs access to your calendar to sync wedding events.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "WedPlan uses Face ID to allow you to log in securely and quickly.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "WedPlan needs your location to help you find and save vendor locations.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "WedPlan needs your location to help you find and save vendor locations.";
+				INFOPLIST_KEY_NSRemindersUsageDescription = "WedPlan needs access to your reminders to add event reminders.";
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "WedPlan needs to send you notifications for event reminders.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -280,10 +548,18 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WedPlan/WedPlan.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "WedPlan needs access to your calendar to sync wedding events.";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "WedPlan needs access to your calendar to sync wedding events.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "WedPlan uses Face ID to allow you to log in securely and quickly.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "WedPlan needs your location to help you find and save vendor locations.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "WedPlan needs your location to help you find and save vendor locations.";
+				INFOPLIST_KEY_NSRemindersUsageDescription = "WedPlan needs access to your reminders to add event reminders.";
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "WedPlan needs to send you notifications for event reminders.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -306,9 +582,96 @@
 			};
 			name = Release;
 		};
+		77AEF9612F9DD4FF0088FAF7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = WedPlanWidget/WedPlanWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WedPlanWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WedPlanWidget;
+				INFOPLIST_KEY_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACH_O_TYPE = mh_execute;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "COBSCCOMP242P-057.WedPlan.WedPlanWidget";
+				PRODUCT_BUNDLE_PACKAGE_TYPE = "XPC!";
+				PRODUCT_NAME = WedPlanWidgetExtension;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		77AEF9622F9DD4FF0088FAF7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = WedPlanWidget/WedPlanWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WedPlanWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WedPlanWidget;
+				INFOPLIST_KEY_NSExtensionPointIdentifier = "com.apple.widgetkit-extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MACH_O_TYPE = mh_execute;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "COBSCCOMP242P-057.WedPlan.WedPlanWidget";
+				PRODUCT_BUNDLE_PACKAGE_TYPE = "XPC!";
+				PRODUCT_NAME = WedPlanWidgetExtension;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C02B420AE909E695181E4C27 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		634817DDC9F1F8E03CBC78D5 /* Build configuration list for PBXNativeTarget "WedPlanTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C02B420AE909E695181E4C27 /* Release */,
+				3B3DEE6CF69D36938DE11F70 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		778ECBE72F80B9B5004C60C4 /* Build configuration list for PBXProject "WedPlan" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -327,7 +690,55 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		77AEF9602F9DD4FF0088FAF7 /* Build configuration list for PBXNativeTarget "WedPlanWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				77AEF9612F9DD4FF0088FAF7 /* Debug */,
+				77AEF9622F9DD4FF0088FAF7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		77AEFEB42F9DE6CB0088FAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.12.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		77AEFEB52F9DE6E80088FAF7 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 77AEFEB42F9DE6CB0088FAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		77AEFEB72F9DE6F30088FAF7 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 77AEFEB42F9DE6CB0088FAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		77AEFEB92F9DE6FB0088FAF7 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 77AEFEB42F9DE6CB0088FAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		77AEFEBB2F9DE7070088FAF7 /* FirebaseFirestoreCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 77AEFEB42F9DE6CB0088FAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFirestoreCombine-Community";
+		};
+		77AEFEBF2F9DE7C30088FAF7 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 77AEFEB42F9DE6CB0088FAF7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 778ECBE42F80B9B5004C60C4 /* Project object */;
 }

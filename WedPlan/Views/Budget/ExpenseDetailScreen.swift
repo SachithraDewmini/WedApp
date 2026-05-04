@@ -1,20 +1,14 @@
 //
-//  ExpenseDetails.swift
-//  WedPlan
-//
-//  Created by COBSCCOMP242P-057 on 2026-04-04.
-//
-
-//
 //  ExpenseDetailScreen.swift
 //  WedPlan
 //
 
 import SwiftUI
 
-struct ExpenseDetail View {
+struct ExpenseDetailScreen: View {
     let expense: ExpenseModel
     @ObservedObject var budgetVM: BudgetViewModel
+    @ObservedObject var weddingVM: WeddingViewModel
     @Environment(\.dismiss) var dismiss
     @State private var showingDeleteAlert = false
     
@@ -113,7 +107,9 @@ struct ExpenseDetail View {
                 Button("Cancel", role: .cancel) { }
                 Button("Delete", role: .destructive) {
                     Task {
+                        let expenseAmount = expense.amount
                         await budgetVM.deleteExpense(expenseId: expense.id, weddingId: expense.weddingId)
+                        await weddingVM.updateSpentBudget(budgetVM.getTotalSpent() - expenseAmount)
                         dismiss()
                     }
                 }

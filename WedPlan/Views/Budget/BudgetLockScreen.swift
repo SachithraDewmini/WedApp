@@ -1,10 +1,7 @@
 //
-//  BudgetLockView.swift
+//  BudgetLockScreen.swift
 //  WedPlan
 //
-//  Created by COBSCCOMP242P-057 on 2026-04-04.
-//
-
 
 import SwiftUI
 import LocalAuthentication
@@ -176,7 +173,7 @@ struct PasscodeEntryScreen: View {
                 .textContentType(.oneTimeCode)
                 .frame(width: 0, height: 0)
                 .opacity(0)
-                .onChange(of: passcode) { newValue in
+                .onChange(of: passcode) { oldValue, newValue in
                     if newValue.count == 6 {
                         verifyPasscode()
                     }
@@ -208,7 +205,6 @@ struct PasscodeEntryScreen: View {
         }
         .background(AppColors.background)
         .onAppear {
-            // Auto-focus the text field
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
                 UIApplication.shared.sendAction(#selector(UIResponder.becomeFirstResponder), to: nil, from: nil, for: nil)
             }
@@ -222,8 +218,6 @@ struct PasscodeEntryScreen: View {
         } else {
             showError = true
             passcode = ""
-            
-            // Hide error after 2 seconds
             DispatchQueue.main.asyncAfter(deadline: .now() + 2) {
                 showError = false
             }

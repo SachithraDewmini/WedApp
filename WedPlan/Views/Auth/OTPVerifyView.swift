@@ -32,42 +32,39 @@ struct OTPVerifyView: View {
     
     var body: some View {
         VStack(spacing: 32) {
-            Spacer()
+            Spacer().frame(height: 40)
             
-            // Back button
-            HStack {
-                Button(action: { dismiss() }) {
-                    Image(systemName: "chevron.left")
-                        .font(.system(size: 20, weight: .semibold))
-                        .foregroundColor(AppColors.primary)
-                }
-                Spacer()
-            }
-            .padding(.horizontal, 24)
+            // Header
+            Text("Verify Email")
+                .font(AppFonts.heading(28))
+                .foregroundColor(AppColors.textPrimary)
             
-            // Icon
+            // Icon (Matching Image)
             ZStack {
                 Circle()
                     .fill(AppColors.primary.opacity(0.1))
-                    .frame(width: 110, height: 110)
-                Image(systemName: "123.rectangle.fill")
+                    .frame(width: 100, height: 100)
+                Image(systemName: "lock.shield.fill")
                     .resizable()
                     .scaledToFit()
-                    .frame(width: 52, height: 52)
+                    .frame(width: 50, height: 50)
                     .foregroundColor(AppColors.primary)
+                    .overlay(
+                        Image(systemName: "arrow.2.circlepath")
+                            .font(.system(size: 20, weight: .bold))
+                            .foregroundColor(AppColors.primary)
+                            .offset(y: -5)
+                    )
             }
             
-            // Title
-            VStack(spacing: 8) {
-                Text("Verify Code")
-                    .font(AppFonts.heading(28))
-                    .foregroundColor(AppColors.textPrimary)
-                Text("We sent a 4-digit code to")
-                    .font(AppFonts.body(15))
-                    .foregroundColor(AppColors.textSecondary)
-                Text(email)
-                    .font(AppFonts.subheading(15))
-                    .foregroundColor(AppColors.primary)
+            // Red Underlines
+            VStack(spacing: 4) {
+                Capsule()
+                    .fill(AppColors.primary)
+                    .frame(width: 120, height: 4)
+                Capsule()
+                    .fill(AppColors.primary)
+                    .frame(width: 80, height: 4)
             }
             
             // OTP Boxes
@@ -78,43 +75,10 @@ struct OTPVerifyView: View {
                         isFocused: focusedIndex == index
                     )
                     .focused($focusedIndex, equals: index)
-                    .onChange(of: otpFields[index]) { newValue in
+                    .onChange(of: otpFields[index]) { oldValue, newValue in
                         handleOTPChange(at: index, newValue: newValue)
                     }
                 }
-            }
-            
-            // Timer / Resend
-            VStack(spacing: 8) {
-                if canResend {
-                    Button(action: resendCode) {
-                        Text("Resend Code")
-                            .font(AppFonts.subheading(15))
-                            .foregroundColor(AppColors.primary)
-                    }
-                } else {
-                    HStack(spacing: 4) {
-                        Text("Code expires in")
-                            .font(AppFonts.body(14))
-                            .foregroundColor(AppColors.textSecondary)
-                        Text(formatTime(timeRemaining))
-                            .font(AppFonts.subheading(14))
-                            .foregroundColor(AppColors.error)
-                    }
-                }
-            }
-            
-            // Error message
-            if !verificationError.isEmpty {
-                HStack(spacing: 8) {
-                    Image(systemName: "exclamationmark.circle.fill")
-                        .foregroundColor(AppColors.error)
-                    Text(verificationError)
-                        .font(AppFonts.body(13))
-                        .foregroundColor(AppColors.error)
-                }
-                .padding(.horizontal, 24)
-                .multilineTextAlignment(.center)
             }
             
             // Verify Button
@@ -124,14 +88,38 @@ struct OTPVerifyView: View {
                         .tint(.white)
                         .frame(maxWidth: .infinity)
                         .frame(height: 52)
+                        .background(AppColors.primary)
+                        .cornerRadius(10)
                 } else {
                     Text("Verify Code")
-                        .primaryButtonStyle()
+                        .font(.system(size: 16, weight: .bold))
+                        .foregroundColor(.white)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 52)
+                        .background(AppColors.primary)
+                        .cornerRadius(10)
                 }
             }
             .disabled(!isComplete || isVerifying)
             .opacity(isComplete && !isVerifying ? 1 : 0.5)
-            .padding(.horizontal, 28)
+            .padding(.horizontal, 24)
+            
+            // Resend link
+            Button(action: resendCode) {
+                Text("Didn't receive? Resend code")
+                    .font(AppFonts.body(14))
+                    .foregroundColor(AppColors.textSecondary)
+            }
+            .disabled(!canResend)
+            .opacity(canResend ? 1 : 0.6)
+            
+            if !verificationError.isEmpty {
+                Text(verificationError)
+                    .font(AppFonts.body(13))
+                    .foregroundColor(AppColors.error)
+                    .padding(.horizontal, 24)
+                    .multilineTextAlignment(.center)
+            }
             
             Spacer()
         }
@@ -166,41 +154,6 @@ struct OTPVerifyView: View {
         }
     }
     
-    private func formatTime(_ seconds: Int) -> String {
-        let minutes = seconds / 60
-        let remainingSeconds = seconds % 60
-        return String(format: "%02d:%02d", minutes, remainingSeconds)
-    }
-    
-    // MARK: - Verify Code with Firestore
-    private func verifyCode() {
-        guard isComplete else { return }
-        
-        isVerifying = true
-        verificationError = ""
-        
-        Task {
-            do {
-                let isValid = try await OTPService.shared.verifyOTP(email: email, code: enteredCode)
-                
-                await MainActor.run {
-                    isVerifying = false
-                    if isValid {
-                        navigateToNewPassword = true
-                    } else {
-                        verificationError = "Invalid or expired verification code. Please try again."
-                    }
-                }
-            } catch {
-                await MainActor.run {
-                    isVerifying = false
-                    verificationError = "Verification failed: \(error.localizedDescription)"
-                }
-            }
-        }
-    }
-    
-    // MARK: - Timer
     private func startTimer() {
         timer?.invalidate()
         timeRemaining = 300
@@ -217,30 +170,50 @@ struct OTPVerifyView: View {
         }
     }
     
-    // MARK: - Resend Code
+    private func verifyCode() {
+        guard isComplete else { return }
+        isVerifying = true
+        
+        Task {
+            do {
+                let isValid = try await OTPService.shared.verifyOTP(email: email, code: enteredCode)
+                await MainActor.run {
+                    isVerifying = false
+                    if isValid {
+                        navigateToNewPassword = true
+                    } else {
+                        verificationError = "Invalid or expired code. Please try again."
+                    }
+                }
+            } catch {
+                await MainActor.run {
+                    isVerifying = false
+                    verificationError = "Verification failed: \(error.localizedDescription)"
+                }
+            }
+        }
+    }
+    
     private func resendCode() {
         Task {
             do {
                 let otp = OTPService.shared.generateOTP()
                 try await OTPService.shared.sendOTP(email: email, otp: otp)
-                
                 await MainActor.run {
                     startTimer()
                     verificationError = ""
-                    // Clear OTP fields
                     otpFields = ["", "", "", ""]
                     focusedIndex = 0
                 }
             } catch {
                 await MainActor.run {
-                    verificationError = "Failed to resend code. Please try again."
+                    verificationError = "Failed to resend. Please try again."
                 }
             }
         }
     }
 }
 
-// MARK: - OTP Box Component
 struct OTPBox: View {
     @Binding var text: String
     var isFocused: Bool
@@ -249,21 +222,14 @@ struct OTPBox: View {
         TextField("", text: $text)
             .keyboardType(.numberPad)
             .multilineTextAlignment(.center)
-            .font(.system(size: 26, weight: .bold, design: .rounded))
+            .font(.system(size: 24, weight: .bold))
             .foregroundColor(AppColors.textPrimary)
-            .frame(width: 62, height: 68)
-            .background(AppColors.inputFill)
-            .cornerRadius(14)
+            .frame(width: 55, height: 60)
+            .background(Color.white)
+            .cornerRadius(10)
             .overlay(
-                RoundedRectangle(cornerRadius: 14)
-                    .stroke(
-                        isFocused ? AppColors.primary : AppColors.inputBorder,
-                        lineWidth: isFocused ? 2.5 : 1
-                    )
-            )
-            .shadow(
-                color: isFocused ? AppColors.primary.opacity(0.15) : .clear,
-                radius: 6
+                RoundedRectangle(cornerRadius: 10)
+                    .stroke(isFocused ? AppColors.primary : AppColors.primary.opacity(0.3), lineWidth: 1.5)
             )
     }
 }
